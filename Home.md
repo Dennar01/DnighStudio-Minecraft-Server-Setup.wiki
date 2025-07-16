@@ -24,4 +24,4 @@ For additional support, feel free to reach out to us through the contact informa
 If you need help or have any questions, you can reach us at:
 
 - **Email**: [dennarrodriguez@gmail.com](mailto:dennarrodriguez@gmail.com)
-- **Discord**: dennar__#1234
+- **Discord**: dennar__
