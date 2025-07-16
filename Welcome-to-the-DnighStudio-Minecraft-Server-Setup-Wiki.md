@@ -15,8 +15,8 @@ This is the official setup guide for the **Minecraft Survival Server** created b
 
 If you have any questions or need further assistance, feel free to contact us:
 
-- **Email**: [contacto@dnighstudio.com](mailto:contacto@dnighstudio.com)
-- **Discord**: DnighStudio#1234
+- **Email**: [dennarrodriguez@gmail.com](mailto:dennarrodriguez@gmail.com)
+- **Discord**: dennar__#1234
 
 ---
 
